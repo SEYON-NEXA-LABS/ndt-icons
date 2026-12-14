@@ -142,3 +142,99 @@ export function PipeSpoolIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+export function SteamTrapIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <circle cx="12" cy="12" r="6" />
+      <path d="M3 12h3M18 12h3" />
+      <path d="M10 10h4v4h-4Z" />
+    </svg>
+  );
+}
+
+export function ExpansionJointIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h3l1.5-4 2 8 2-8 2 8 2-8 1.5 4h4" />
+    </svg>
+  );
+}
+
+export function RuptureDiscIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h6M15 12h6" />
+      <path d="M9 7v10M15 7v10" />
+      <path d="M9 9q3 3 6 0" />
+    </svg>
+  );
+}
+
+export function FlameArrestorIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="6" y="7" width="12" height="10" rx="2" />
+      <path d="M3 12h3M18 12h3" />
+      <path d="M9.5 7v10M12 7v10M14.5 7v10" strokeDasharray="1.5 1.5" />
+    </svg>
+  );
+}
+
+export function UnionPipeIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h5.5M15.5 12H21" />
+      <rect x="8.5" y="7" width="3" height="10" rx="1.25" />
+      <rect x="12.5" y="7" width="3" height="10" rx="1.25" />
+    </svg>
+  );
+}
+
+export function RunningTrapIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 9h4a2 2 0 0 1 2 2v4a3 3 0 0 0 6 0v-4a2 2 0 0 1 2-2h4" />
+    </svg>
+  );
+}
+
+export function BlindFlangeIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 9.5h10M4 14.5h10" />
+      <rect x="14" y="5" width="3" height="14" rx="1.25" />
+      <rect x="18" y="6" width="2" height="12" rx="1" />
+    </svg>
+  );
+}
+
+export function PipeAnchorIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 10h18" />
+      <path d="M12 10v7" />
+      <path d="M6 17h12M8 20h8" />
+    </svg>
+  );
+}
+
+export function PipeGuideIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h18" />
+      <path d="M7 6v3M17 6v3M7 15v3M17 15v3" />
+      <path d="M5 6h14M5 18h14" />
+    </svg>
+  );
+}
+
+export function SlopeDownIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 17h16" strokeDasharray="2 2" />
+      <path d="M5 7l13 7" />
+      <path d="M14.5 15l3.5-1-1-3.5" />
+    </svg>
+  );
+}

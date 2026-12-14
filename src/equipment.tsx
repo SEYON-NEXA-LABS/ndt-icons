@@ -57,3 +57,42 @@ export function InstrumentPanelIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+export function ThermowellIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <circle cx="12" cy="7" r="4" />
+      <path d="M12 11v8" />
+      <path d="M4 15h16" />
+    </svg>
+  );
+}
+
+export function PressureTapIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <circle cx="12" cy="7" r="4" />
+      <path d="M12 7l2-1.5" />
+      <path d="M12 11v6M4 17h16" />
+    </svg>
+  );
+}
+
+export function InjectionQuillIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 15h16M4 19h16" />
+      <path d="M9 5h6M12 5v11.5l2 1" />
+    </svg>
+  );
+}
+
+export function CorrosionProbeIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="9.5" y="4" width="5" height="4" rx="1.25" />
+      <path d="M11 8v8M13 8v8" />
+      <path d="M4 14h16" />
+    </svg>
+  );
+}

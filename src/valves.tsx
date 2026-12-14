@@ -72,3 +72,54 @@ export function ValveSafetyReliefIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+export function ValveNeedleIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 9.5v7a1 1 0 0 0 1.5.85l5.5-3.5a1 1 0 0 0 0-1.7L5.5 8.65A1 1 0 0 0 4 9.5Z" />
+      <path d="M20 9.5v7a1 1 0 0 1-1.5.85L13 13.85a1 1 0 0 1 0-1.7l5.5-3.5A1 1 0 0 1 20 9.5Z" />
+      <path d="M12 15.5V4M9.5 4h5" />
+    </svg>
+  );
+}
+
+export function ValvePlugIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 9v6a1 1 0 0 0 1.5.85L10 13.5M20 9v6a1 1 0 0 1-1.5.85L14 13.5M4 9a1 1 0 0 1 1.5-.85L10 10.5M20 9a1 1 0 0 0-1.5-.85L14 10.5" />
+      <rect x="10" y="9" width="4" height="6" rx="1.25" />
+    </svg>
+  );
+}
+
+export function ValveDiaphragmIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 11v6a1 1 0 0 0 1.5.85L11 14.5a1 1 0 0 0 0-1.7L5.5 10.15A1 1 0 0 0 4 11Z" />
+      <path d="M20 11v6a1 1 0 0 1-1.5.85L13 14.5a1 1 0 0 1 0-1.7l5.5-2.65A1 1 0 0 1 20 11Z" />
+      <path d="M7.5 10.5q4.5-4.5 9 0" />
+    </svg>
+  );
+}
+
+export function ValveThreeWayIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 7v6a1 1 0 0 0 1.5.85L11 10.5a1 1 0 0 0 0-1.7L5.5 6.15A1 1 0 0 0 4 7Z" />
+      <path d="M20 7v6a1 1 0 0 1-1.5.85L13 10.5a1 1 0 0 1 0-1.7l5.5-2.65A1 1 0 0 1 20 7Z" />
+      <path d="M9 19h6a1 1 0 0 0 .85-1.5L12.5 12a1 1 0 0 0-1.7 0L7.5 17.5A1 1 0 0 0 9 19Z" />
+    </svg>
+  );
+}
+
+export function ValveBalancingIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 9.5v7a1 1 0 0 0 1.5.85l5.5-3.5a1 1 0 0 0 0-1.7L5.5 8.65A1 1 0 0 0 4 9.5Z" />
+      <path d="M20 9.5v7a1 1 0 0 1-1.5.85L13 13.85a1 1 0 0 1 0-1.7l5.5-3.5A1 1 0 0 1 20 9.5Z" />
+      <circle cx="8" cy="5.5" r="1.5" />
+      <circle cx="16" cy="5.5" r="1.5" />
+      <path d="M8 7v3.5M16 7v3.5" />
+    </svg>
+  );
+}
