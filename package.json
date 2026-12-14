@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Open-source React SVG icons for Non-Destructive Testing (NDT), Welding, and Asset Integrity engineering.",
   "license": "MIT",
+  "homepage": "https://ndtexchange.com/ecosystem/piping-isometric-studio",
   "main": "./src/index.tsx",
   "types": "./src/index.tsx",
   "scripts": {
