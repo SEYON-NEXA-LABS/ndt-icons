@@ -1,0 +1,27 @@
+{
+  "name": "@ndtexchange/icons",
+  "version": "0.1.0",
+  "description": "Open-source React SVG icons for Non-Destructive Testing (NDT), Welding, and Asset Integrity engineering.",
+  "license": "MIT",
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "export:svgs": "node scripts/export-svgs.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "keywords": [
+    "ndt",
+    "nde",
+    "ultrasonic",
+    "paut",
+    "tofd",
+    "welding",
+    "piping",
+    "icons",
+    "svg",
+    "react"
+  ]
+}

@@ -1,0 +1,144 @@
+import * as React from 'react';
+import { baseProps, NdtIconProps } from './shared';
+
+export function FlangeWeldNeckIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="4" y="4" width="3" height="16" rx="1.25" />
+      <path d="M7 7q3 1.5 5 2.5v5q-2 1-5 2.5" />
+      <path d="M12 9.5h8M12 14.5h8" />
+    </svg>
+  );
+}
+
+export function ReducerConcentricIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M5 6.5v11A1.5 1.5 0 0 0 6.85 19l11-2.8a1.5 1.5 0 0 0 1.15-1.45V9.25A1.5 1.5 0 0 0 17.85 7.8l-11-2.8A1.5 1.5 0 0 0 5 6.5Z" />
+      <path d="M2 12h3M19 12h3" />
+    </svg>
+  );
+}
+
+export function ReducerEccentricIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M5 7.5v8A1.5 1.5 0 0 0 6.5 17h11a1.5 1.5 0 0 0 1.5-1.5v-4.2a1.5 1.5 0 0 0-1.1-1.45l-11-3.1A1.5 1.5 0 0 0 5 7.5Z" />
+      <path d="M2 17h3M19 17h3" />
+    </svg>
+  );
+}
+
+export function TeeEqualIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 10h18M3 14h6.5M14.5 14H21" />
+      <path d="M9.5 14v7M14.5 14v7" />
+    </svg>
+  );
+}
+
+export function SpectacleBlindIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <circle cx="12" cy="7" r="3.5" />
+      <circle cx="12" cy="17" r="3.5" />
+      <path d="M12 10.5v3" />
+      <path d="M9.5 14.5l5 5" />
+    </svg>
+  );
+}
+
+export function StrainerYIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 10h18M9 10l5 9 3-1.75-4.25-7.25" />
+    </svg>
+  );
+}
+
+export function OrificePlateIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h18" />
+      <path d="M12 5v5M12 14v5" />
+      <path d="M10.5 7v10M13.5 7v10" strokeDasharray="1.5 1.5" />
+    </svg>
+  );
+}
+
+export function Elbow90Icon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M5 18V9a4 4 0 0 1 4-4h9" />
+      <path d="M10 18v-5a3 3 0 0 1 3-3h5" />
+    </svg>
+  );
+}
+
+export function Elbow45Icon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M5 17h4.5a3 3 0 0 0 2.1-.9l5.9-5.9" />
+      <path d="M5 13h3.2a2 2 0 0 0 1.4-.6l5.1-5.1" />
+    </svg>
+  );
+}
+
+export function PipeCapIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 8h9a4 4 0 0 1 0 8H4" />
+      <path d="M4 7v10" />
+    </svg>
+  );
+}
+
+export function PipeSupportHangerIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M8 4h8M12 4v6" />
+      <circle cx="12" cy="14" r="4" />
+      <path d="M4 14h4M16 14h4" />
+    </svg>
+  );
+}
+
+export function FlowArrowIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h15" />
+      <path d="M14.5 8.5Q17 11 19 12q-2 1-4.5 3.5" />
+    </svg>
+  );
+}
+
+export function CmlThicknessPointIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 15h18" />
+      <circle cx="12" cy="9" r="4" />
+      <path d="M12 13v4" />
+    </svg>
+  );
+}
+
+export function IsometricGridIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z" />
+      <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
+    </svg>
+  );
+}
+
+export function PipeSpoolIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="4" y="6" width="2.5" height="12" rx="1.25" />
+      <rect x="17.5" y="6" width="2.5" height="12" rx="1.25" />
+      <path d="M6.5 9.5h11M6.5 14.5h11" />
+      <path d="M12 8.5v7" strokeDasharray="1.5 1.5" />
+    </svg>
+  );
+}
