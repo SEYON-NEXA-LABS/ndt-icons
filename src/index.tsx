@@ -4,3 +4,4 @@ export * from './probes';
 export * from './valves';
 export * from './piping';
 export * from './equipment';
+export * from './welding';
