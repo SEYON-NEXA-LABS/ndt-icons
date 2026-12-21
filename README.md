@@ -1,15 +1,18 @@
 # @ndtexchange/icons
 
-Open-source, single-stroke React SVG icon library for **Non-Destructive Testing (NDT)**, **ISO 14617 / ISA-5.1 P&ID**, **Piping Isometric CAD**, and **Asset Integrity** engineering tools.
+Open-source, single-stroke React SVG icon library for **Non-Destructive Testing (NDT)**, **ISO 14617-2:2025 / ISA-5.1 P&ID**, **Piping Isometric CAD**, and **Asset Integrity** engineering tools.
 
 Built for [NDT Exchange](https://ndtexchange.com) — used in our free browser-based [Piping Isometric Studio](https://ndtexchange.com/ecosystem/piping-isometric-studio) and engineering calculators.
 
 ## Features
-- **53+ Engineering Icons** across 4 categories:
+- **102 Engineering Icons** across 7 domain modules (see [`DOMAINS.md`](./DOMAINS.md)):
+  - **General Diagram Symbols (`general.tsx`):** 20 core **ISO 14617-2:2025** symbols (flow direction, junctions, crossings, adjustability, variability, rotation, motion, actuation, signal line, indicator, alarm, interlock, ground/earth, enclosure, thermal insulation)
+  - **Instrumentation & Control (`instrumentation.tsx`):** 12 **ISO 14617 Parts 5 & 6 / ISA-5.1** symbols (pressure gauge, temperature sensor, flow meter, level indicator, transmitter, controller, recorder, switch, orifice flow, flanged thermowell, analyzer, pneumatic signal)
   - **NDT Probes & Defects (`probes.tsx`):** 0° Straight Beam, Angle Beam, PAUT Array, TOFD Pair, V-Groove Weld, Crack
   - **ISO 14617 / ISA-5.1 Valves (`valves.tsx`):** Gate, Globe, Ball, Check, Butterfly, Control, Safety Relief, Needle, Plug, Diaphragm, 3-Way, Balancing
-  - **Piping & Fittings (`piping.tsx`):** Weld Neck Flange, Blind Flange, Concentric/Eccentric Reducers, Equal Tee, Spectacle Blind, Y-Strainer, Orifice Plate, 90°/45° Elbows, Pipe Cap, Pipe Support Hanger, Flow Arrow, CML Thickness Point, Isometric Grid, Pipe Spool, Running Trap, Steam Trap, Expansion Joint, Rupture Disc, Flame Arrestor, Union
+  - **Piping & Fittings (`piping.tsx`):** Weld Neck Flange, Blind Flange, Concentric/Eccentric Reducers, Equal Tee, Spectacle Blind, Y-Strainer, Orifice Plate, 90°/45° Elbows, Pipe Cap, Pipe Support Hanger, Flow Arrow, CML Thickness Point, Isometric Grid, Pipe Spool, Running Trap, Steam Trap, Expansion Joint, Rupture Disc, Flame Arrestor, Union, Pipe Anchor, Pipe Guide, Slope Down
   - **Process Equipment & Instruments (`equipment.tsx`):** Pressure Vessel, Shell & Tube Heat Exchanger, Storage Tank, Centrifugal Pump, Field/Panel Instruments, Thermowell, Pressure Tap, Injection Quill, Corrosion Probe
+  - **Welding Symbols (`welding.tsx`):** 17 AWS A2.4 / ISO 2553 welding & joint symbols
 - **Single-Stroke, Smooth-Corner Style:** `24x24` `viewBox`, `fill="none"`, `stroke="currentColor"`, `strokeWidth={1.75}`
 - **Static `.svg` Export:** Run `npm run export:svgs` to generate standalone `.svg` files in `svgs/`, or use `downloadIconAsSvg()` in the browser.
 
@@ -134,3 +137,45 @@ export function Toolbar() {
 | <img src="./svgs/weld-flush-contour.svg" width="48" height="48" alt="WeldFlushContourIcon" /> | `WeldFlushContourIcon` | `svgs/weld-flush-contour.svg` |
 | <img src="./svgs/weld-convex-contour.svg" width="48" height="48" alt="WeldConvexContourIcon" /> | `WeldConvexContourIcon` | `svgs/weld-convex-contour.svg` |
 | <img src="./svgs/weld-concave-contour.svg" width="48" height="48" alt="WeldConcaveContourIcon" /> | `WeldConcaveContourIcon` | `svgs/weld-concave-contour.svg` |
+
+### General Diagram Symbols — ISO 14617-2:2025 (src/general.tsx) (20)
+
+| Icon | Component | SVG |
+| :---: | :--- | :--- |
+| <img src="./svgs/iso-flow-direction.svg" width="48" height="48" alt="IsoFlowDirectionIcon" /> | `IsoFlowDirectionIcon` | `svgs/iso-flow-direction.svg` |
+| <img src="./svgs/iso-flow-bidirectional.svg" width="48" height="48" alt="IsoFlowBidirectionalIcon" /> | `IsoFlowBidirectionalIcon` | `svgs/iso-flow-bidirectional.svg` |
+| <img src="./svgs/iso-flow-mass-energy.svg" width="48" height="48" alt="IsoFlowMassEnergyIcon" /> | `IsoFlowMassEnergyIcon` | `svgs/iso-flow-mass-energy.svg` |
+| <img src="./svgs/iso-junction-connected.svg" width="48" height="48" alt="IsoJunctionConnectedIcon" /> | `IsoJunctionConnectedIcon` | `svgs/iso-junction-connected.svg` |
+| <img src="./svgs/iso-crossing-unconnected.svg" width="48" height="48" alt="IsoCrossingUnconnectedIcon" /> | `IsoCrossingUnconnectedIcon` | `svgs/iso-crossing-unconnected.svg` |
+| <img src="./svgs/iso-adjustability.svg" width="48" height="48" alt="IsoAdjustabilityIcon" /> | `IsoAdjustabilityIcon` | `svgs/iso-adjustability.svg` |
+| <img src="./svgs/iso-variability-preset.svg" width="48" height="48" alt="IsoVariabilityPresetIcon" /> | `IsoVariabilityPresetIcon` | `svgs/iso-variability-preset.svg` |
+| <img src="./svgs/iso-rotation-cw.svg" width="48" height="48" alt="IsoRotationCwIcon" /> | `IsoRotationCwIcon` | `svgs/iso-rotation-cw.svg` |
+| <img src="./svgs/iso-rotation-bidirectional.svg" width="48" height="48" alt="IsoRotationBidirectionalIcon" /> | `IsoRotationBidirectionalIcon` | `svgs/iso-rotation-bidirectional.svg` |
+| <img src="./svgs/iso-linear-motion.svg" width="48" height="48" alt="IsoLinearMotionIcon" /> | `IsoLinearMotionIcon` | `svgs/iso-linear-motion.svg` |
+| <img src="./svgs/iso-oscillation.svg" width="48" height="48" alt="IsoOscillationIcon" /> | `IsoOscillationIcon` | `svgs/iso-oscillation.svg` |
+| <img src="./svgs/iso-mechanical-link.svg" width="48" height="48" alt="IsoMechanicalLinkIcon" /> | `IsoMechanicalLinkIcon` | `svgs/iso-mechanical-link.svg` |
+| <img src="./svgs/iso-manual-actuator.svg" width="48" height="48" alt="IsoManualActuatorIcon" /> | `IsoManualActuatorIcon` | `svgs/iso-manual-actuator.svg` |
+| <img src="./svgs/iso-signal-line.svg" width="48" height="48" alt="IsoSignalLineIcon" /> | `IsoSignalLineIcon` | `svgs/iso-signal-line.svg` |
+| <img src="./svgs/iso-indicator.svg" width="48" height="48" alt="IsoIndicatorIcon" /> | `IsoIndicatorIcon` | `svgs/iso-indicator.svg` |
+| <img src="./svgs/iso-alarm.svg" width="48" height="48" alt="IsoAlarmIcon" /> | `IsoAlarmIcon` | `svgs/iso-alarm.svg` |
+| <img src="./svgs/iso-safety-interlock.svg" width="48" height="48" alt="IsoSafetyInterlockIcon" /> | `IsoSafetyInterlockIcon` | `svgs/iso-safety-interlock.svg` |
+| <img src="./svgs/iso-ground-earth.svg" width="48" height="48" alt="IsoGroundEarthIcon" /> | `IsoGroundEarthIcon` | `svgs/iso-ground-earth.svg` |
+| <img src="./svgs/iso-boundary-enclosure.svg" width="48" height="48" alt="IsoBoundaryEnclosureIcon" /> | `IsoBoundaryEnclosureIcon` | `svgs/iso-boundary-enclosure.svg` |
+| <img src="./svgs/iso-thermal-insulation.svg" width="48" height="48" alt="IsoThermalInsulationIcon" /> | `IsoThermalInsulationIcon` | `svgs/iso-thermal-insulation.svg` |
+
+### Instrumentation & Control — ISO 14617 Parts 5 & 6 / ISA-5.1 (src/instrumentation.tsx) (12)
+
+| Icon | Component | SVG |
+| :---: | :--- | :--- |
+| <img src="./svgs/inst-pressure-gauge.svg" width="48" height="48" alt="InstPressureGaugeIcon" /> | `InstPressureGaugeIcon` | `svgs/inst-pressure-gauge.svg` |
+| <img src="./svgs/inst-temperature-sensor.svg" width="48" height="48" alt="InstTemperatureSensorIcon" /> | `InstTemperatureSensorIcon` | `svgs/inst-temperature-sensor.svg` |
+| <img src="./svgs/inst-flow-meter.svg" width="48" height="48" alt="InstFlowMeterIcon" /> | `InstFlowMeterIcon` | `svgs/inst-flow-meter.svg` |
+| <img src="./svgs/inst-level-indicator.svg" width="48" height="48" alt="InstLevelIndicatorIcon" /> | `InstLevelIndicatorIcon` | `svgs/inst-level-indicator.svg` |
+| <img src="./svgs/inst-transmitter.svg" width="48" height="48" alt="InstTransmitterIcon" /> | `InstTransmitterIcon` | `svgs/inst-transmitter.svg` |
+| <img src="./svgs/inst-controller.svg" width="48" height="48" alt="InstControllerIcon" /> | `InstControllerIcon` | `svgs/inst-controller.svg` |
+| <img src="./svgs/inst-recorder.svg" width="48" height="48" alt="InstRecorderIcon" /> | `InstRecorderIcon` | `svgs/inst-recorder.svg` |
+| <img src="./svgs/inst-switch.svg" width="48" height="48" alt="InstSwitchIcon" /> | `InstSwitchIcon` | `svgs/inst-switch.svg` |
+| <img src="./svgs/inst-orifice-flow.svg" width="48" height="48" alt="InstOrificeFlowIcon" /> | `InstOrificeFlowIcon` | `svgs/inst-orifice-flow.svg` |
+| <img src="./svgs/inst-thermowell-flanged.svg" width="48" height="48" alt="InstThermowellFlangedIcon" /> | `InstThermowellFlangedIcon` | `svgs/inst-thermowell-flanged.svg` |
+| <img src="./svgs/inst-analyzer.svg" width="48" height="48" alt="InstAnalyzerIcon" /> | `InstAnalyzerIcon` | `svgs/inst-analyzer.svg` |
+| <img src="./svgs/inst-pneumatic-signal.svg" width="48" height="48" alt="InstPneumaticSignalIcon" /> | `InstPneumaticSignalIcon` | `svgs/inst-pneumatic-signal.svg` |

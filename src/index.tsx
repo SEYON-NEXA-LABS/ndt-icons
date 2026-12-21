@@ -5,3 +5,5 @@ export * from './valves';
 export * from './piping';
 export * from './equipment';
 export * from './welding';
+export * from './general';
+export * from './instrumentation';
