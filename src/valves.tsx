@@ -45,7 +45,7 @@ export function ValveButterflyIcon({ size = 24, ...props }: NdtIconProps) {
   return (
     <svg {...baseProps(size)} {...props}>
       <path d="M5 7v10M19 7v10" />
-      <path d="M7.5 16.5l9-9" />
+      <path d="M7.5 16.5l3.25-3.25M13.25 10.75L16.5 7.5" />
       <circle cx="12" cy="12" r="1.75" />
     </svg>
   );
@@ -78,7 +78,7 @@ export function ValveNeedleIcon({ size = 24, ...props }: NdtIconProps) {
     <svg {...baseProps(size)} {...props}>
       <path d="M4 9.5v7a1 1 0 0 0 1.5.85l5.5-3.5a1 1 0 0 0 0-1.7L5.5 8.65A1 1 0 0 0 4 9.5Z" />
       <path d="M20 9.5v7a1 1 0 0 1-1.5.85L13 13.85a1 1 0 0 1 0-1.7l5.5-3.5A1 1 0 0 1 20 9.5Z" />
-      <path d="M12 15.5V4M9.5 4h5" />
+      <path d="M12 11.5V4M9.5 4h5" />
     </svg>
   );
 }

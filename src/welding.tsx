@@ -76,7 +76,7 @@ export function WeldPlugSlotIcon({ size = 24, ...props }: NdtIconProps) {
 export function WeldSpotIcon({ size = 24, ...props }: NdtIconProps) {
   return (
     <svg {...baseProps(size)} {...props}>
-      <path d="M4 12h16" />
+      <path d="M4 12h3.5M16.5 12H20" />
       <circle cx="12" cy="12" r="4.5" />
     </svg>
   );
@@ -85,9 +85,9 @@ export function WeldSpotIcon({ size = 24, ...props }: NdtIconProps) {
 export function WeldSeamIcon({ size = 24, ...props }: NdtIconProps) {
   return (
     <svg {...baseProps(size)} {...props}>
-      <path d="M4 12h16" />
+      <path d="M4 12h3.5M16.5 12H20" />
       <circle cx="12" cy="12" r="4.5" />
-      <path d="M7.5 10h9M7.5 14h9" />
+      <path d="M8 10h8M8 14h8" />
     </svg>
   );
 }

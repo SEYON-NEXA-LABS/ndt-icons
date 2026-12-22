@@ -60,9 +60,9 @@ export function StrainerYIcon({ size = 24, ...props }: NdtIconProps) {
 export function OrificePlateIcon({ size = 24, ...props }: NdtIconProps) {
   return (
     <svg {...baseProps(size)} {...props}>
-      <path d="M3 12h18" />
+      <path d="M3 12h5.5M15.5 12H21" />
       <path d="M12 5v5M12 14v5" />
-      <path d="M10.5 7v10M13.5 7v10" strokeDasharray="1.5 1.5" />
+      <path d="M9.5 7v10M14.5 7v10" strokeDasharray="1.5 1.5" />
     </svg>
   );
 }
