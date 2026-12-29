@@ -62,3 +62,117 @@ export function DefectCrackIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+/**
+ * Pack 1: NDT Methods & Hardware (10 Non-Overlapping Single-Stroke Icons)
+ */
+export function ProbeEddyCurrentIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M12 3v5" />
+      <ellipse cx="12" cy="10" rx="5" ry="2" />
+      <ellipse cx="12" cy="13.5" rx="5" ry="2" />
+      <path d="M4 19h16" />
+      <path d="M9 17.5a5 2.2 0 0 0 6 0" strokeDasharray="2 2" />
+    </svg>
+  );
+}
+
+export function ProbeMagneticYokeIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M6 17V9a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v8" />
+      <path d="M4 17h4M16 17h4" />
+      <path d="M8.5 15.5c2 2.2 5 2.2 7 0" strokeDasharray="2 2" />
+      <path d="M12 5V2.5" />
+    </svg>
+  );
+}
+
+export function DyePenetrantIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="6" y="9" width="7" height="11" rx="1.5" />
+      <path d="M8 9V6.5h3V9" />
+      <path d="M13 7.5l6-2.5M13 8l6.5 1M13 8.5l5.5 3.5" strokeDasharray="2 2" />
+    </svg>
+  );
+}
+
+export function RtSourceCameraIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="3" y="8" width="9" height="9" rx="2" />
+      <circle cx="7.5" cy="12.5" r="2" />
+      <path d="M12 12.5h4" />
+      <path d="M16 10l5-3v11l-5-3" />
+    </svg>
+  );
+}
+
+export function XrayTubeIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="5" y="4" width="14" height="6" rx="2" />
+      <path d="M9 10h6" />
+      <path d="M9 10l-4 10h14l-4-10" strokeDasharray="2 2" />
+      <circle cx="12" cy="7" r="1.2" />
+    </svg>
+  );
+}
+
+export function RadiationWarningIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <circle cx="12" cy="12" r="9.5" />
+      <circle cx="12" cy="12" r="2" />
+      <path d="M10.3 10.7 7.6 6.2a6.8 6.8 0 0 1 8.8 0l-2.7 4.5" />
+      <path d="M10 12H4.8a7.2 7.2 0 0 0 3.4 6.1L11 13.7" />
+      <path d="M14 12h5.2a7.2 7.2 0 0 1-3.4 6.1L13 13.7" />
+    </svg>
+  );
+}
+
+export function MflScannerIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="4" y="10" width="16" height="5.5" rx="1.5" />
+      <path d="M12 10V4h5" />
+      <circle cx="7.5" cy="17" r="2" />
+      <circle cx="16.5" cy="17" r="2" />
+      <path d="M3 20.5h18" />
+    </svg>
+  );
+}
+
+export function ThicknessGaugeIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <rect x="5" y="3" width="11" height="17" rx="2" />
+      <rect x="7.5" y="5.5" width="6" height="5" rx="0.8" />
+      <path d="M8 14h2M11 14h2M8 17h5" />
+      <path d="M16 14c3 0 4 2 4 4.5" />
+      <path d="M18.5 19.5h3" />
+    </svg>
+  );
+}
+
+export function CalibrationBlockIiwIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 18h18V9h-5V6H3v12Z" />
+      <circle cx="8" cy="11.5" r="2" />
+      <path d="M14 18a4 4 0 0 1 4-4" strokeDasharray="2 2" />
+    </svg>
+  );
+}
+
+export function IrisTurbineIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <circle cx="12" cy="12" r="8.5" />
+      <circle cx="12" cy="12" r="3" />
+      <path d="M12 3.5V9M12 15v5.5M3.5 12H9M15 12h5.5" strokeDasharray="2 2" />
+    </svg>
+  );
+}

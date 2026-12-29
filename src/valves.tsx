@@ -34,9 +34,12 @@ export function ValveBallIcon({ size = 24, ...props }: NdtIconProps) {
 export function ValveCheckIcon({ size = 24, ...props }: NdtIconProps) {
   return (
     <svg {...baseProps(size)} {...props}>
-      <path d="M4 7v10M20 7v10" />
-      <path d="M4 8l16 8" />
-      <path d="M16.5 16.5 20 16l-1.5-3.25" />
+      {/* Horizontal pipe stubs */}
+      <path d="M2 12h3M19 12h3" />
+      {/* Classic ISO 14617-8 / ISA-5.1 Check Valve body: two end bars + flapper + seat */}
+      <path d="M5 7v10M19 7v10" />
+      <path d="M5 17L17.2 7.5" />
+      <circle cx="17.2" cy="7.5" r="1.2" />
     </svg>
   );
 }

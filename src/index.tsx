@@ -7,3 +7,6 @@ export * from './equipment';
 export * from './welding';
 export * from './general';
 export * from './instrumentation';
+export * from './defects';
+export * from './assets';
+export * from './qa-safety';

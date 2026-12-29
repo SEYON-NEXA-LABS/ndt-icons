@@ -5,10 +5,13 @@ Open-source, single-stroke React SVG icon library for **Non-Destructive Testing 
 Built for [NDT Exchange](https://ndtexchange.com) — used in our free browser-based [Piping Isometric Studio](https://ndtexchange.com/ecosystem/piping-isometric-studio) and engineering calculators.
 
 ## Features
-- **114 Engineering Icons** across 7 domain modules (see [`DOMAINS.md`](./DOMAINS.md)):
+- **154 Engineering Icons** across 10 domain modules (see [`DOMAINS.md`](./DOMAINS.md)):
   - **General Diagram Symbols (`general.tsx`):** 20 core **ISO 14617-2:2025** symbols (flow direction, junctions, crossings, adjustability, variability, rotation, motion, actuation, signal line, indicator, alarm, interlock, ground/earth, enclosure, thermal insulation)
   - **Instrumentation & Control (`instrumentation.tsx`):** 12 **ISO 14617 Parts 5 & 6 / ISA-5.1** symbols (pressure gauge, temperature sensor, flow meter, level indicator, transmitter, controller, recorder, switch, orifice flow, flanged thermowell, analyzer, pneumatic signal)
-  - **NDT Probes & Defects (`probes.tsx`):** 0° Straight Beam, Angle Beam, PAUT Array, TOFD Pair, V-Groove Weld, Crack
+  - **NDT Probes & Hardware (`probes.tsx`):** 0° Straight Beam, Angle Beam, PAUT Array, TOFD Pair, V-Groove Weld, Crack, ECT Bobbin Coil, MPI Yoke, PT Dye Penetrant, RT Gamma Camera, X-Ray Tube, Radiation Trefoil, MFL Floor Scanner, UT Thickness Gauge, IIW V1/V2 Calibration Block, IRIS Rotary Head
+  - **Defects & Damage Mechanisms (`defects.tsx`):** Porosity, Slag Inclusion, Lack of Fusion, Incomplete Penetration, Undercut, Pitting, Lamination, Erosion/Thinning, Dent/Gouge, Blister
+  - **Industrial Assets & Field Ops (`assets.tsx`):** U-Tube Bundle, Floating Head Exchanger, Boiler Waterwall, Floating Roof Tank, Horton Sphere, Pipeline Riser, Offshore Jacket, Wind Turbine, RVI Drone, Rope Access Technician
+  - **QA, Safety & Reporting (`qa-safety.tsx`):** ITP Hold Point, Witness Point, Level III Seal, QR Asset Tag, Permit-to-Work, Hard Hat, Gas Detector, Confined Space, Calibration Certificate, Signed Report
   - **ISO 14617 / ISA-5.1 Valves (`valves.tsx`):** Gate, Globe, Ball, Check, Swing Check, Butterfly, Control, Safety Relief, Needle, Plug, Diaphragm, 3-Way, Balancing, OS&Y, Motorized/Solenoid, Angle, ESD Shutdown
   - **Piping & Fittings (`piping.tsx`):** Weld Neck Flange, Blind Flange, Concentric/Eccentric Reducers, Equal Tee, Tee Outlet Up/Down, Pipe Cross, Spectacle Blind, Y-Strainer, Orifice Plate, 90°/45°/Up/Down Elbows, Pipe Cap, Pipe Support Hanger, Spring Hanger, Drain Point, Flow Arrow, CML Thickness Point, Isometric Grid, Pipe Spool, Running Trap, Steam Trap, Expansion Joint, Rupture Disc, Flame Arrestor, Union, Pipe Anchor, Pipe Guide, Slope Down
   - **Process Equipment & Instruments (`equipment.tsx`):** Pressure Vessel, Shell & Tube Heat Exchanger, Storage Tank, Centrifugal Pump, Field/Panel Instruments, Thermowell, Pressure Tap, Injection Quill, Corrosion Probe
