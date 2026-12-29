@@ -5,11 +5,11 @@ Open-source, single-stroke React SVG icon library for **Non-Destructive Testing 
 Built for [NDT Exchange](https://ndtexchange.com) — used in our free browser-based [Piping Isometric Studio](https://ndtexchange.com/ecosystem/piping-isometric-studio) and engineering calculators.
 
 ## Features
-- **102 Engineering Icons** across 7 domain modules (see [`DOMAINS.md`](./DOMAINS.md)):
+- **104 Engineering Icons** across 7 domain modules (see [`DOMAINS.md`](./DOMAINS.md)):
   - **General Diagram Symbols (`general.tsx`):** 20 core **ISO 14617-2:2025** symbols (flow direction, junctions, crossings, adjustability, variability, rotation, motion, actuation, signal line, indicator, alarm, interlock, ground/earth, enclosure, thermal insulation)
   - **Instrumentation & Control (`instrumentation.tsx`):** 12 **ISO 14617 Parts 5 & 6 / ISA-5.1** symbols (pressure gauge, temperature sensor, flow meter, level indicator, transmitter, controller, recorder, switch, orifice flow, flanged thermowell, analyzer, pneumatic signal)
   - **NDT Probes & Defects (`probes.tsx`):** 0° Straight Beam, Angle Beam, PAUT Array, TOFD Pair, V-Groove Weld, Crack
-  - **ISO 14617 / ISA-5.1 Valves (`valves.tsx`):** Gate, Globe, Ball, Check, Butterfly, Control, Safety Relief, Needle, Plug, Diaphragm, 3-Way, Balancing
+  - **ISO 14617 / ISA-5.1 Valves (`valves.tsx`):** Gate, Globe, Ball, Check, Butterfly, Control, Safety Relief, Needle, Plug, Diaphragm, 3-Way, Balancing, OS&Y, Motorized/Solenoid
   - **Piping & Fittings (`piping.tsx`):** Weld Neck Flange, Blind Flange, Concentric/Eccentric Reducers, Equal Tee, Spectacle Blind, Y-Strainer, Orifice Plate, 90°/45° Elbows, Pipe Cap, Pipe Support Hanger, Flow Arrow, CML Thickness Point, Isometric Grid, Pipe Spool, Running Trap, Steam Trap, Expansion Joint, Rupture Disc, Flame Arrestor, Union, Pipe Anchor, Pipe Guide, Slope Down
   - **Process Equipment & Instruments (`equipment.tsx`):** Pressure Vessel, Shell & Tube Heat Exchanger, Storage Tank, Centrifugal Pump, Field/Panel Instruments, Thermowell, Pressure Tap, Injection Quill, Corrosion Probe
   - **Welding Symbols (`welding.tsx`):** 17 AWS A2.4 / ISO 2553 welding & joint symbols

@@ -123,3 +123,34 @@ export function ValveBalancingIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+/**
+ * ISO 14617-8 OS&Y (Outside Screw & Yoke) Rising Stem Gate Valve
+ */
+export function ValveOsyIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 11l8 5-8 5V11z" />
+      <path d="M20 11l-8 5 8 5V11z" />
+      <path d="M9.5 13.5L10.5 8h3l1 5.5" />
+      <line x1="8.5" y1="8" x2="15.5" y2="8" />
+      <line x1="12" y1="16" x2="12" y2="3" />
+      <line x1="10.8" y1="5.2" x2="13.2" y2="4.4" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-6 / 14617-8 Motorized / Solenoid Actuated Valve
+ */
+export function ValveSolenoidIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 11l8 5-8 5V11z" />
+      <path d="M20 11l-8 5 8 5V11z" />
+      <line x1="12" y1="16" x2="12" y2="9.5" />
+      <rect x="8" y="2.5" width="8" height="7" rx="1" />
+      <path d="M10 7.7V4.3l2 2.2 2-2.2v3.4" strokeWidth={1.5} />
+    </svg>
+  );
+}
