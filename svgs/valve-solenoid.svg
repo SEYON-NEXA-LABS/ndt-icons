@@ -3,5 +3,5 @@
       <path d="M20 11l-8 5 8 5V11z" />
       <line x1="12" y1="16" x2="12" y2="9.5" />
       <rect x="8" y="2.5" width="8" height="7" rx="1" />
-      <path d="M10 7.7V4.3l2 2.2 2-2.2v3.4" strokeWidth={1.5} />
+      <path d="M10 7.7V4.3l2 2.2 2-2.2v3.4" stroke-width="1.5" />
 </svg>

@@ -238,3 +238,94 @@ export function SlopeDownIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+/**
+ * ISO 14617-3 Elbow Up (+Z vertical turn, non-overlapping single-stroke)
+ */
+export function ElbowUpIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M5 19h9a5 5 0 0 0 5-5V5" />
+      <path d="M5 14h6a3 3 0 0 0 3-3V5" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-3 Elbow Down (-Z vertical turn, non-overlapping single-stroke)
+ */
+export function ElbowDownIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M5 5h9a5 5 0 0 1 5 5v9" />
+      <path d="M5 10h6a3 3 0 0 1 3 3v6" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-3 Tee Outlet Up (non-overlapping single-stroke)
+ */
+export function TeeOutletUpIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 14h18" />
+      <path d="M3 10h6.5M14.5 10H21" />
+      <path d="M9.5 10V3M14.5 10V3" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-3 Tee Outlet Down (non-overlapping single-stroke)
+ */
+export function TeeOutletDownIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 10h18" />
+      <path d="M3 14h6.5M14.5 14H21" />
+      <path d="M9.5 14v7M14.5 14v7" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-3 4-Way Equal Pipe Cross (non-overlapping corners)
+ */
+export function PipeCrossIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M9.5 3v6.5H3" />
+      <path d="M14.5 3v6.5H21" />
+      <path d="M9.5 21v-6.5H3" />
+      <path d="M14.5 21v-6.5H21" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617 Pipe Spring Hanger Support (non-overlapping single-stroke)
+ */
+export function SpringHangerIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M7 3h10" />
+      <path d="M12 3v3" />
+      <path d="M12 6l3 2-6 2.5 6 2.5-6 2.5 3 1.5" />
+      <path d="M5 19.5a7 7 0 0 1 14 0" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617 Low-Point Drain Connection (non-overlapping single-stroke)
+ */
+export function DrainPointIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 8h18" />
+      <path d="M12 8v8" />
+      <path d="M9 16l3 4 3-4" />
+    </svg>
+  );
+}

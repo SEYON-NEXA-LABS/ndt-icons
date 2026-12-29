@@ -1,6 +1,6 @@
 {
   "name": "@ndtexchange/icons",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Open-source React SVG icons for Non-Destructive Testing (NDT), Welding, Asset Integrity engineering, and ISO 14617-2:2025 Graphical symbols for diagrams.",
   "license": "MIT",
   "homepage": "https://ndtexchange.com/ecosystem/icons",

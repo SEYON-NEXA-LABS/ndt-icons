@@ -154,3 +154,46 @@ export function ValveSolenoidIcon({ size = 24, ...props }: NdtIconProps) {
     </svg>
   );
 }
+
+/**
+ * ISO 14617-8 Angle Valve (90° Inlet-to-Bottom Body, Non-Overlapping)
+ */
+export function ValveAngleIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 7v6a1 1 0 0 0 1.5.85L12 10l-6.5-3.85A1 1 0 0 0 4 7Z" />
+      <path d="M9 19h6a1 1 0 0 0 .85-1.5L12 10l-3.85 7.5A1 1 0 0 0 9 19Z" />
+      <path d="M12 10V4.5" />
+      <path d="M8.5 4.5h7" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-8 ESD / Safety Shutdown Valve (Non-Overlapping Single-Stroke)
+ */
+export function ValveEsdIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M4 11.5v7a1 1 0 0 0 1.5.85L11 15.85a1 1 0 0 0 0-1.7L5.5 10.65A1 1 0 0 0 4 11.5Z" />
+      <path d="M20 11.5v7a1 1 0 0 1-1.5.85L13 15.85a1 1 0 0 1 0-1.7l5.5-3.5A1 1 0 0 1 20 11.5Z" />
+      <path d="M12 14v-4" />
+      <path d="M12 3l4 3.5-4 3.5-4-3.5Z" />
+    </svg>
+  );
+}
+
+/**
+ * ISO 14617-8 Swing Check Valve (Non-Overlapping Single-Stroke)
+ */
+export function ValveSwingCheckIcon({ size = 24, ...props }: NdtIconProps) {
+  return (
+    <svg {...baseProps(size)} {...props}>
+      <path d="M3 12h3" />
+      <path d="M18 12h3" />
+      <circle cx="12" cy="12" r="6" />
+      <path d="M8.5 8.5l7 7" />
+      <circle cx="8.5" cy="8.5" r="1.1" />
+    </svg>
+  );
+}
